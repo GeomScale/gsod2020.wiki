@@ -52,7 +52,7 @@ The best GSoD applications tend to be 10+ pages printed.  Planning is a key part
 
 Provide a detailed timeline of how you plan to spend your season.
 
-Make sure to identify what you plan to accomplish in each month of the project.  Google has asked organizations to be more directive about milestones. Also be sure to identify what you will accomplish between acceptance and the official start of documentinf. 
+Make sure to identify what you plan to accomplish in each month of the project.  Google has asked organizations to be more directive about milestones. Also be sure to identify what you will accomplish between acceptance and the official start of documenting. 
 
 What is your contingency plan for things not going to schedule? We understand things change, but how are you planning to address changes and setbacks?
 
