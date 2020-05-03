@@ -11,8 +11,8 @@ Everyone who wants to participate in Google Season of Docs with **GeomScale** sh
 
 In short, each technical writer selected for a GSoC project will get paid to work on a **GeomScale** related project for 3 months during the summer:
 
-- Mentors can [add projects](https://github.com/GeomScale/gsoc2020/wiki/table-of-proposed-coding-projects) to give ideas to technical writers.
-- Technical writers should look at the [list of projects](https://github.com/GeomScale/gsoc2020/wiki/table-of-proposed-coding-projects) to see if any project interests them. Then email the project mentors to express your interest, and describe any prior experience. 
+- Mentors can [add projects](https://github.com/GeomScale/gsod2020/wiki/List-of-proposed-projects) to give ideas to technical writers.
+- Technical writers should look at the [list of projects](https://github.com/GeomScale/gsod2020/wiki/List-of-proposed-projects) to see if any project interests them. Then email the project mentors to express your interest, and describe any prior experience. 
 - It is highly recommended for a technical writer to provide a link to a portfolio of technical writing projects that he/she has participated in the past such as source code documentation, tutorials, howto's, vignettes etc. 
 - After opening communication with project mentors, each technical writer must write an application with a detailed timeline, following this [application template](https://github.com/GeomScale/gsod2020/wiki/application-template). See also this [link](https://developers.google.com/season-of-docs/docs/tech-writer-application-hints) for hints. Successful applications are shared with mentors for feedback before submission of a final application on [Google](https://developers.google.com/season-of-docs).
 - For real time communication technical writers and mentors can use [gitter](https://gitter.im/GeomScale/community?utm_source=share-link&utm_medium=link&utm_campaign=share-link).  
@@ -23,7 +23,7 @@ In short, each technical writer selected for a GSoC project will get paid to wor
 
 ### Proposed Projects 
 
-See: [table of proposed projects](https://github.com/GeomScale/gsoc2020/wiki/table-of-proposed-projects)
+See: [table of proposed projects](https://github.com/GeomScale/gsod2020/wiki/List-of-proposed-projects)
 
 ### Status and Timeline
 
