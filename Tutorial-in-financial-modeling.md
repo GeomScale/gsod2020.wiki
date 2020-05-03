@@ -1,10 +1,10 @@
 ## Overview 
 
-The fast growth of asset management industry during the past few decades has highlighted the analysis of portfolio allocation performance as an important aspect of modern finance. Research in this area is axed on Sharpe-like ratios proposed in the 1960’s. The major drawback of these techniques is the identification of benchmark portfolios and that they suffer from significant estimation errors, which prevent any performance comparison to be significant.  
+The fast growth of asset management industry during the past few decades  highlighted the analysis of portfolio allocation performance as an important aspect of modern finance. Research in this area is axed on Sharpe-like ratios proposed in the 1960’s. The major drawbacks of these techniques are on the one hand the identification of benchmark portfolios and on the other that they suffer from significant estimation errors. The latter prevents any performance comparison to be significant.  
 
 `volesti` provides the computation (few milliseconds for stock markets with thousands of assets) of the score of a portfolio defined as the percentage of all possible portfolios that it has outperformed, in terms of return. An important advantage of this score is that it makes the score robust against shocks hitting equally all asset returns, such as risk-free shocks in the classical APT model, and volatility jumps. This score combined with a similar score on volatility can be used to detect financial crises in big stock markets.  
 
-The usability of these components in `volesti` is limited since most of them lack proper documentation and are provided as computations related to geometrical problems and not to FinTech. Thus, those algorithmic and computational tools is difficult to be reached by FinTech community. The aim of this project is to write a tutorial and a documentation to highlight those tools and make them easily accessible to researchers or asset managers. 
+The usability of these components in `volesti` is limited since most of them lack proper documentation and are provided as computations related to geometrical problems and not to FinTech. Thus, these algorithmic and computational tools are not easy accesible by FinTech community. The aim of this project is to write a tutorial and a documentation to highlight these tools and make them easily accessible to researchers or asset managers. 
 
 ## Details of your coding project
 
