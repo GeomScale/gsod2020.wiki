@@ -1,8 +1,8 @@
 ## Overview 
 
-GeomScale's software package `volesti` provides efficient multidimensional sampling and volume computations in high dimensions. Those computational tools are crucial for multiply purposes, including modern machine learning and data science. Problems such as optimization and integration can be efficiently solved via sampling, while volume computation is a fundamental and computationally hard problem, a special case of integration. Moreover, `volesti` provides functionality for high-dimensional copula estimation that is useful but not limited to modelling financial crises. `volesti` is written in C++ but there are two interfaces in R and python.
+GeomScale's software package `volesti` provides efficient multidimensional sampling and volume computations in high dimensions. These computational tools are crucial for multiply purposes, including modern machine learning and data science. For example, using sampling, we can solve efficiently problems in optimization, while volume computation, a fundamental and computationally hard problem is a cornerstone for efficient algorithms for integration. Moreover, `volesti` provides functionality for high-dimensional copula estimation that is useful, among other things, to model financial crises. `volesti` is written in C++ but there are also interfaces in R and python.
 
-An introduction to `volesti` is of great interest as it concerns several diverged scientific and business communities. This documentation has to be able to explain how `volesti` can be used (a) to handle abstract geometric notions in practice, (b) to perform hard computations giving ordinary as well as extreme examples, (c) to solve difficult problems presented in scientific and business applications.  
+An introduction to `volesti` is of great interest as it concerns several diverged scientific and business communities. This documentation should explain how `volesti` can be used (a) to handle abstract geometric notions in practice, (b) to perform hard computations giving ordinary as well as extreme examples, and (c) to solve difficult problems presented in scientific and business applications.  
 
 ## Related work
 
