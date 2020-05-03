@@ -7,6 +7,7 @@ Technical writers, please look for a project that interests you in the table bel
  [[MENTORS-COPY-THIS-TEMPLATE]]  |                          |  
 [Introduction to volesti](https://github.com/GeomScale/gsod2020/wiki/Introduction-to-volesti) | V Fisikopoulos, A Chalkis, E Tsigaridas |  
 [Tutorial in sampling based metabolic flux analysis in biology](https://github.com/GeomScale/gsod2020/wiki/Tutorial-in-sampling-based-metabolic-flux-analysis-in-biology) | E Tsigaridas, V Fisikopoulos, A Chalkis |  
+[Tutorial in financial modeling](https://github.com/GeomScale/gsod2020/wiki/Tutorial-in-financial-modeling) | A Chalkis, E Tsigaridas, V Fisikopoulos |  
  
 
 The **GeomScale** mentor community will discuss all technical writers' applications
