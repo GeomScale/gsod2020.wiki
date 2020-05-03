@@ -2,9 +2,10 @@ Project mentors, please edit this wiki page, and add your ideas to the table bel
 
 Technical writers, please look for a project that interests you in the table below.
 
- Proposal                        | Mentors                  | Languages | 
----------------------------------|--------------------------|-----------| 
- [[MENTORS-COPY-THIS-TEMPLATE]]  |                          |           | 
+ Proposal                        | Mentors                  |  
+---------------------------------|--------------------------|  
+ [[MENTORS-COPY-THIS-TEMPLATE]]  |                          |  
+[Introduction to volesti](https://github.com/GeomScale/gsod2020/wiki/Introduction-to-volesti) | V Fisikopoulos, A Chalkis, E Tsigaridas |  
  
 
 All technical writers' applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, writer's ability to successfully finish the project, and impact for the **GeomScale** project. If **GeomScale** is accepted as an organization, a finite number of slots will be granted to **GeomScale** by Google, thus only the best proposals will get chosen. This implies that it is possible that some proposals will not become GSoD projects even if they are supported by a good techical writer's application. 
