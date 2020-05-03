@@ -8,7 +8,7 @@ The usability of these components in `volesti` is limited since most of them lac
 
 ## Details of your coding project
 
-The project could be split in the following tasks:  
+The project splits in the following tasks:  
 
 * Documentation and tutorial for the portfolio score computations and comparison with other alternatives.  
 * Documentation and tutorial for sampling uniformly distributed portfolios.  
